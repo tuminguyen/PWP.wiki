@@ -26,18 +26,14 @@ There are several courts for one sport and each court has multiple time slots. F
 Describe at least two clients or services that could use your Web API. You must explain here what is the functionality provided by the client/service, and how it uses the Web API to implement this functionality. 
 
 1. Booking sport shift over the world.
-The API can be scaled up worldwide. From that, all centers **over the world** can offer their customers to book the courts online by using the same platform (BYC) instead of installing or accessing different websites. If centers from all the countries using BYC, users only need to follow simple steps to complete the booking for their shift. 
-
-_The process is described as follows:_
+The API can be scaled up worldwide. From that, all centers **over the world** can offer their customers to book the courts online by using the same platform (BYC) instead of installing or accessing different websites. If centers from all the countries using BYC, users only need to follow simple steps to complete the booking for their shift. _The process is described as follows:_
 - Choose country
 - Choose city
 - Choose sport center
 - Same steps: pick sport, pick date, pick time, book and confirm
 
 2. Booking ticket in cinema
-The API can be used for the same concept of booking in cinema. By using BYC, users can check out for the tickets thereby freely customize their preferences such as time and seat, etc.,
-
-_The process is described as follows:_
+The API can be used for the same concept of booking in cinema. By using BYC, users can check out for the tickets thereby freely customize their preferences such as time and seat, etc.,. _The process is described as follows:_
 - Choose the cinema
 - Choose movie
 - Choose date and time
@@ -45,9 +41,7 @@ _The process is described as follows:_
 - Checkout
 
 3. Booking the doctor appointment
-Hospitals (or private clinics) can utilize BYC as the system for booking appointment with doctors. This will help in scheduling appointment, which results in reducing the overloaded work and avoids crowd at the hospital. 
-
-_The process (for one hospital) is described as follows:_
+Hospitals (or private clinics) can utilize BYC as the system for booking appointment with doctors. This will help in scheduling appointment, which results in reducing the overloaded work and avoids crowd at the hospital. _The process (for one hospital) is described as follows:_
 - Choose doctor
 - Choose date
 - Choose time
@@ -55,9 +49,7 @@ _The process (for one hospital) is described as follows:_
 - Make a reservation
 
 4. Booking car parking lot
-There are several parking areas in a city and this API can help to reserve a parking lot from it. Also, this reduces the efforts in finding a parking place, in case users do not know the locations of the parking areas. BYC will list out the availability of parking lots from different parking locations in the city. Afterwards, users can freely choose the parking place as well as other preferences such as time and lot for their reservation.
-
-_The process (for one city) is described as follows:_
+There are several parking areas in a city and this API can help to reserve a parking lot from it. Also, this reduces the efforts in finding a parking place, in case users do not know the locations of the parking areas. BYC will list out the availability of parking lots from different parking locations in the city. Afterwards, users can freely choose the parking place as well as other preferences such as time and lot for their reservation. _The process (for one city) is described as follows:_
 - Choose the parking place
 - Choose the date
 - Choose the time
