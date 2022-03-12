@@ -61,3 +61,33 @@ There are several parking areas in a city and this API can help to reserve a par
 As mentioned earlier, this work resembles play.fi, which utilizes REST APIs with HTTP protocol specifically GET and POST for different functionalities, namely signup, signin and display courts' availability, view the booking history, etc., 
 
 Client can use the API via portal (web interface). They can interact by clicking or typing (when log in). For example, to book a court, the client need to login _(click and type)_, pick sport _(click)_, pick date _(click)_, pick time slot _(click)_ and confirm button _(click)_.
+
+## API design
+|  Resource name       | Resource url | Resource description |
+|:-------------------: |:------------:|:--------------------:|
+|users|/api/users/|Get all users or create a new user|
+|user by ID|/api/users/{id}|Get, edit or delete a user|
+|sports|/api/sports/|Get all sports from database or add a new sport in database|
+|sport by ID|/api/sports/{sport_id}|Get, edit or delete a sport|
+|sport courts|/api/sports/{sport_id}/courts/|Get all courts of a sport|
+|court by ID|/api/sports/{sport_id}/courts/{court_no}/|Get, edit or delete a court|
+|courts by input_date (collection)|/api/sports/{sport_id}/{input_date}/courts/freeslots/|Get all freeslots of all courts of a sport and input date from database|
+|court by input_date and court_no (item)|/api/sports/{sport_id}/{input_date}/courts/{court_no}/freeslot/|Edit freeslot of a court for specific sport and input date in database|
+|Reservations|/api/users/{username}/reservations/|Get all reservations or add a new reservation|
+|Reservation by ID|/api/users/{username}/reservations/{id}|Get, edit or delete a reservation|
+
+
+
+
+|         | **GET**|**PUT**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|
+|/api/users/|Get all users||Create new user||
+|/api/users/{id}|Get a single user|Request for edit of a user's details||Request for user deletion|
+|/api/sports|Get all sports||Add a new sport||
+|/api/sports/{sport_id}/|Get a sport|Edit a sport||Delete a sport|
+|/api/sports/{sport_id}/courts/|Get all sports of a court||||
+|/api/sports/{sport_id}/courts/{court_no}/|Get a court|Edit a court's details||Delete a court|
+|/api/sports/{sport_id}/{input_date}/courts/freeslots/|Get all freeslots of all courts of a sport and input date from db||||
+|/api/sports/{sport_id}/{input_date}/courts/{court_no}/freeslot/||Edit freeslot of a court for specific sport and input date in db|||
+|/api/users/{username}/reservations/|Get all reservations||add a new reservation||
+|/api/users/{username}/reservations/{id}|Get a reservatio|Edit reservation||Delete a reservation|
