@@ -63,7 +63,7 @@ As mentioned earlier, this work resembles play.fi, which utilizes REST APIs with
 Client can use the API via portal (web interface). They can interact by clicking or typing (when log in). For example, to book a court, the client need to login _(click and type)_, pick sport _(click)_, pick date _(click)_, pick time slot _(click)_ and confirm button _(click)_.
 
 ## API design
-### Resource table
+#### Resource table
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |users|/api/users/|Get all users or create a new user|
@@ -78,7 +78,7 @@ Client can use the API via portal (web interface). They can interact by clicking
 |Reservation by ID|/api/users/{username}/reservations/{id}|Get, edit or delete a reservation|
 
 
-### Uniform Interface
+#### Uniform Interface
 
 |         | **GET**|**PUT**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|
