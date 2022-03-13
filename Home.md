@@ -74,8 +74,8 @@ Client can use the API via portal (web interface). They can interact by clicking
 |court by ID|/api/sports/{sport_name}/courts/{court_no}/|Delete all records of a court (court which is not maintained anymore)|
 |courts by input_date (collection)|/api/sports/{sport_name}/courts/{input_date}/|Get details of all courts on a sport for the selected date|
 |court by input_date and court_no (item)|/api/sports/{sport_name}/courts/{input_date}/{court_no}/|Edit freeslot of a court after user confirmation|
-|Reservations|/api/users/{username}/reservations/|Get all reservations or add a new reservation|
-|Reservation by ID|/api/users/{username}/reservations/{id}|Delete a reservation|
+|Reservations|/api/reservations/{username}|Get all reservations or add a new reservation|
+|Reservation by ID|/api/reservations/{id}|Delete a reservation|
 
 
 #### Uniform Interface
@@ -90,5 +90,5 @@ Client can use the API via portal (web interface). They can interact by clicking
 |/api/sports/{sport_name}/courts/{court_no}/||||Delete all records of a court (court which is not maintained anymore)|
 |/api/sports/{sport_name}/courts/{input_date}/|Get details of all courts on a sport for the selected date||||
 |/api/sports/{sport_name}/courts/{input_date}/{court_no}/||Edit freeslot of a court after user confirmation|||
-|/api/users/{username}/reservations/|Get all reservations||Add a new reservation||
-|/api/users/{username}/reservations/{id}||||Delete a reservation|
+|/api/reservations/{username}|Get all reservations||Add a new reservation||
+|/api/reservations/{id}||||Delete a reservation|
