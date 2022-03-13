@@ -67,7 +67,7 @@ Client can use the API via portal (web interface). They can interact by clicking
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |users|/api/users/|Get all users or create a new user|
-|user by ID|/api/users/{username}|Get, edit or delete a user|
+|user by username|/api/users/{username}|Get, edit or delete a user|
 |sports|/api/sports/|Get all sports or add a new sport|
 |sport by name|/api/sports/{sport_name}|Delete a sport|
 |sport courts|/api/sports/{sport_name}/courts/|Add a new court of a sport|
@@ -83,7 +83,7 @@ Client can use the API via portal (web interface). They can interact by clicking
 |         | **GET**|**PUT**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|
 |/api/users/|Get all users||Create new user||
-|/api/users/{username}|Get a single user|Request for edit of a user's details||Request for user deletion|
+|/api/users/{username}|Get a single user|Edit user's profile||Delete a user|
 |/api/sports|Get all sports||Add a new sport||
 |/api/sports/{sport_name}/||||Delete a sport|
 |/api/sports/{sport_name}/courts/|||Add a new court of a sport||
