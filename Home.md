@@ -72,8 +72,8 @@ Client can use the API via portal (web interface). They can interact by clicking
 |sport by name|/api/sports/{sport_name}|Delete a sport|
 |courts|/api/courts/|Add a new court|
 |court by ID|/api/sports/{sport_name}/courts/{court_no}/|Delete all records of a court (court which is not maintained anymore)|
-|courts by input_date (collection)|/api/sports/{sport_name}/{input_date}/courts/|Get details of all courts on a sport for the selected date|
-|court by input_date and court_no (item)|/api/sports/{sport_name}/{input_date}/courts/{court_no}/|Edit freeslot of a court after user confirmation|
+|courts by input_date (collection)|/api/sports/{sport_name}/courts/{input_date}/|Get details of all courts on a sport for the selected date|
+|court by input_date and court_no (item)|/api/sports/{sport_name}/courts/{input_date}/{court_no}/|Edit freeslot of a court after user confirmation|
 |Reservations|/api/users/{username}/reservations/|Get all reservations or add a new reservation|
 |Reservation by ID|/api/users/{username}/reservations/{id}|Delete a reservation|
 
