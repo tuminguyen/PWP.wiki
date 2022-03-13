@@ -70,7 +70,7 @@ Client can use the API via portal (web interface). They can interact by clicking
 |user by ID|/api/users/{username}|Get, edit or delete a user|
 |sports|/api/sports/|Get all sports or add a new sport|
 |sport by name|/api/sports/{sport_name}|Delete a sport|
-|sport courts|/api/sports/{sport_name}/courts/|Add a new court of a sport |
+|sport courts|/api/sports/{sport_name}/courts/|Add a new court of a sport|
 |court by ID|/api/sports/{sport_name}/courts/{court_no}/|Delete a court|
 |courts by input_date (collection)|/api/sports/{sport_name}/{input_date}/courts/|Get details of all courts on a sport for the selected date|
 |court by input_date and court_no (item)|/api/sports/{sport_name}/{input_date}/courts/{court_no}/|Edit freeslot of a court after user confirmation|
@@ -85,10 +85,10 @@ Client can use the API via portal (web interface). They can interact by clicking
 |/api/users/|Get all users||Create new user||
 |/api/users/{username}|Get a single user|Request for edit of a user's details||Request for user deletion|
 |/api/sports|Get all sports||Add a new sport||
-|/api/sports/{sport_id}/|Get a sport|Edit a sport||Delete a sport|
-|/api/sports/{sport_id}/courts/|Get all sports of a court||||
-|/api/sports/{sport_id}/courts/{court_no}/|Get a court|Edit a court's details||Delete a court|
-|/api/sports/{sport_id}/{input_date}/courts/freeslots/|Get all freeslots of all courts of a sport and input date from db||||
-|/api/sports/{sport_id}/{input_date}/courts/{court_no}/freeslot/||Edit freeslot of a court for specific sport and input date in db|||
-|/api/users/{username}/reservations/|Get all reservations||add a new reservation||
-|/api/users/{username}/reservations/{id}|Get a reservatio|Edit reservation||Delete a reservation|
+|/api/sports/{sport_name}/||||Delete a sport|
+|/api/sports/{sport_name}/courts/|||Add a new court of a sport||
+|/api/sports/{sport_name}/courts/{court_no}/||||Delete a court|
+|/api/sports/{sport_name}/{input_date}/courts/|Get details of all courts on a sport for the selected date||||
+|/api/sports/{sport_name}/{input_date}/courts/{court_no}/||Edit freeslot of a court after user confirmation|||
+|/api/users/{username}/reservations/|Get all reservations||Add a new reservation||
+|/api/users/{username}/reservations/{id}||||Delete a reservation|
