@@ -75,7 +75,7 @@ Client can use the API via portal (web interface). They can interact by clicking
 |courts by input_date (collection)|/api/sports/{sport_id}/{input_date}/courts/freeslots/|Get all freeslots of all courts of a sport and input date from database|
 |court by input_date and court_no (item)|/api/sports/{sport_id}/{input_date}/courts/{court_no}/freeslot/|Edit freeslot of a court for specific sport and input date in database|
 |Reservations|/api/users/{username}/reservations/|Get all reservations or add a new reservation|
-|Reservation by ID|/api/users/{username}/reservations/{id}|Get, edit or delete a reservation|
+|Reservation by ID|/api/users/{username}/reservations/{id}|Get or delete a reservation|
 
 
 #### Uniform Interface
