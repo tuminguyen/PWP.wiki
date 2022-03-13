@@ -70,8 +70,8 @@ Client can use the API via portal (web interface). They can interact by clicking
 |user by username|/api/users/{username}|Get, edit or delete a user|
 |sports|/api/sports/|Get all sports or add a new sport|
 |sport by name|/api/sports/{sport_name}|Delete a sport|
-|sport courts|/api/sports/{sport_name}/courts/|Add a new court of a sport|
-|court by ID|/api/sports/{sport_name}/courts/{court_no}/|Delete a court|
+|courts|/api/courts/|Add a new court|
+|court by ID|/api/sports/{sport_name}/courts/{court_no}/|Delete all records of a court (court which is not maintained anymore)|
 |courts by input_date (collection)|/api/sports/{sport_name}/{input_date}/courts/|Get details of all courts on a sport for the selected date|
 |court by input_date and court_no (item)|/api/sports/{sport_name}/{input_date}/courts/{court_no}/|Edit freeslot of a court after user confirmation|
 |Reservations|/api/users/{username}/reservations/|Get all reservations or add a new reservation|
@@ -86,8 +86,8 @@ Client can use the API via portal (web interface). They can interact by clicking
 |/api/users/{username}|Get a single user|Edit user's profile||Delete a user|
 |/api/sports|Get all sports||Add a new sport||
 |/api/sports/{sport_name}/||||Delete a sport|
-|/api/sports/{sport_name}/courts/|||Add a new court of a sport||
-|/api/sports/{sport_name}/courts/{court_no}/||||Delete a court|
+|/api/courts/|||Add a new court||
+|/api/sports/{sport_name}/courts/{court_no}/||||Delete all records of a court (court which is not maintained anymore)|
 |/api/sports/{sport_name}/{input_date}/courts/|Get details of all courts on a sport for the selected date||||
 |/api/sports/{sport_name}/{input_date}/courts/{court_no}/||Edit freeslot of a court after user confirmation|||
 |/api/users/{username}/reservations/|Get all reservations||Add a new reservation||
