@@ -75,7 +75,7 @@ Client can use the API via portal (web interface). They can interact by clicking
 |courts by input_date (collection)|/api/sports/{sport_name}/courts/{input_date}/|Get details of all courts on a sport for the selected date|
 |court by input_date and court_no (item)|/api/sports/{sport_name}/courts/{input_date}/{court_no}/|Edit freeslot of a court after user confirmation|
 |Reservations|/api/reservations/{username}|Get all reservations or add a new reservation|
-|Reservation by ID|/api/reservations/{id}|Delete a reservation|
+|Reservation by ID|/api/reservations/{book_id}|Delete a reservation|
 
 
 #### Uniform Interface
@@ -91,4 +91,4 @@ Client can use the API via portal (web interface). They can interact by clicking
 |/api/sports/{sport_name}/courts/{input_date}/|Get details of all courts on a sport for the selected date||||
 |/api/sports/{sport_name}/courts/{input_date}/{court_no}/||Edit freeslot of a court after user confirmation|||
 |/api/reservations/{username}|Get all reservations||Add a new reservation||
-|/api/reservations/{id}||||Delete a reservation|
+|/api/reservations/{book_id}||||Delete a reservation|
