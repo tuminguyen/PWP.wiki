@@ -185,7 +185,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *VAndananaaaaaa*
+:pencil2: Converters are used to convert single part (parameter) of the route to python type. If in a route multiple parameters are used then to get desired result we would need retrieve parameter values from all converters. For example in our case, for the resource url: /api/sports/{sport_name}/courts/{court_no}/, we would need both SportConverter and CourtConveter to get court resource.
 
 
 |  Resource URL        | Parameter name | Parameter type | Converter name| Note|
