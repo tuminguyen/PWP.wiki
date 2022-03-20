@@ -56,9 +56,16 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-
+|Users       | /api/users/             | Get all users or create a new user          | GET, POST     |    Yes         |
+|Users by username      | /api/users/{username}/              | Get, edit or delete a user            | GET, PUT, DELETE       |     Partial        |
+|Sports      | /api/sports/              | Get all sports or add a new sport            | GET, POST       |     Yes        |
+|Sport by name      | /api/sports/{sport_name}/              | Delete a sport            | DELETE       |     Yes        |
+|Courts      | /api/courts/              | Add a new court            | POST       |     Yes        |
+|Court by ID | /api/sports/{sport_name}/courts/{court_no}/ | Delete all records of a court (court which is not maintained anymore) | DELETE | No|
+|Court by input date | /api/sports/{sport_name}/courts/{input_date}/ | Get details of all courts on a sport for the selected date | GET | Partial  |
+|Court by input date and court number | /api/sports/{sport_name}/courts/{input_date}/{court_no}/  | Edit freeslot of a court after user confirmation| PUT       |Partial|
+|Reservations |/api/reservations/{username}/ | Get all reservations or add a new reservation | GET, POST | Partial |
+|Reservations by ID| /api/reservations/{book_id}/ | Delete a reservation | DELETE | No |
 ---
 
 ## Basic implementation
