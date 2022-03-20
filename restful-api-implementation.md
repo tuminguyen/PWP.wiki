@@ -218,7 +218,15 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: The schemas are used to validate the request data about the required fields and the field's type. This ensures appropriate data is called for a create (POST) or edit (PUT) API.
+
+An example from our system:
+
+_User:_
+- Required: username, pwd, email
+- Type: string, string, string
+
+To create a new user, *username*, *pwd* and *email* are the required fields. So, if the requested data not included one of these fields, it might cause an error and create unsuccessfully. Also, if we set the email value as 11111 (integer), schema will return an TypeError.
 
 ---
 
