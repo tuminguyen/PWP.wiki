@@ -78,16 +78,46 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *The table can have the following structure*
-
+**User table**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|username|String|vandanayadav|Username|Nullable: No, Unique: Yes, Default: No|PRIMARY_KEY| 
+|pwd|String|NguyenYadav@123|Password|Nullable: No, Unique: No, Default: No|| 
+|fname|String|Vandana|First name|Nullable: Yes, Unique: No, Default: No|| 
+|lname|String|Nguyen|Last name|Nullable: Yes, Unique: No, Default: No|| 
+|phone|String|+3584441257|Phone number|Nullable: Yes, Unique: No, Default: No|| 
+|addr|String|Yliopistokatu 20|Address|Nullable: Yes, Unique: No, Default: No||
+|email|String|van.nguyen@gmail.com|Email address|Nullable: No, Unique: Yes, Default: No|| 
+
+**Sport table**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|name|String|badminton|Sport name|Nullable: No, Unique: Yes, Default: No|FOREIGN_KEY| 
+
+**Court table**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer|1|Court ID|Nullable: Yes, Unique: Yes, Default: No|PRIMARY_KEY|
+|sport_name|String|badminton|Sport that court belongs|Nullable: No, Unique: No, Default: No|FOREIGN_KEY: sport.name|
+|court_no|Integer|1|Court number|Nullable: No, Unique: No, Default: No||
+|date|Date|2022-03-11|Date to check availability of courts|Nullable: No, Unique: Yes, Default: No||
+|free_slots|String|7:00,8:00,9:00|Free time slots|Nullable: Yes, Unique: No, Default: No|| 
+
+**Reservation table**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer|1|Booking ID|Nullable: Yes, Unique: Yes, Default: No|PRIMARY_KEY|
+|username|String|vandanayadav|Username|Nullable: No, Unique: No, Default: No|FOREIGN_KEY: user.username|
+|court_id|Integer|1|Court ID|Nullable: No, Unique: No, Default: No|FOREIGN_KEY: court.id|
+|start|String|8:00|Starting time of the booking shift|Nullable: No, Unique: No, Default: No||
+|end|String|10:00|Ending time of the booking shift|Nullable: No, Unique: No, Default: No||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
-
+![diagram](https://github.com/tuminguyen/PWP/blob/master/uploads/PWP-BYC-diagram.png)
 ---
 
 ## Database implementation
