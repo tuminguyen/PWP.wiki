@@ -188,7 +188,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 :pencil2: *Write your text here*
 
 |  Resource URL        | Parameter name | Parameter type | Converter name| Note|
-|:-------------------: |:------------- :|:--------------:|:-------------:|:---:|
+|:-------------------: |:-------------: |:--------------:|:-------------:|:---:|
 | /api/users/ ||||There is no parameter to parse in this resource (UserCollection) so we don't need to use any converter to get all users or create a new one|
 | /api/users/{username}/ |username|String|UserConverter|The "username" parameter in this resource (UserItem) needs to be parsed from string into Python type (return model instance of the specified username)|
 | /api/sports/ ||||There is no parameter to parse in this resource (SportCollection) so we don't need to use any converter to get all users or create a new one|
