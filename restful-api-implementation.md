@@ -56,7 +56,7 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Users       | /api/users/             | Get all users or create a new user          | GET, POST     |    Yes         |
+|User collection      | /api/users/             | Get all users or create a new user          | GET, POST     |    Yes         |
 |Users by username      | /api/users/{username}/              | Get, edit or delete a user            | GET, PUT, DELETE       |     Partial        |
 |Sport collection      | /api/sports/              | Get all sports or add a new sport            | GET, POST       |     Yes        |
 |Sport item      | /api/sports/{sport_name}/              | Delete a sport            | DELETE       |     Yes        |
