@@ -63,7 +63,7 @@ Include a state diagram of your application, in which each resource is a state. 
 ---
 
 :pencil2: *Draw here your state machine diagram*
-
+![state-diagram](https://github.com/tuminguyen/PWP/blob/master/uploads/api_map.png)
 ---
 
 ## API design
