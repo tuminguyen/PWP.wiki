@@ -98,8 +98,9 @@ For all resources you must cover:
 
 
 :pencil2: <strong>Put the link to your API documentation here</strong>
-
-
+- The raw API documentation **(YAML file)** can be found [here](https://github.com/tuminguyen/PWP/blob/master/src/doc/BYC_Open_API_Doc.yaml)
+- To display the YAML file, application need to be run and access the localhost:5000/apidocs/ (or 127.0.0.1:5000/apidocs/)
+![api-docs-screenshot](https://github.com/tuminguyen/PWP/blob/master/uploads/api-documentation-examples.jpg)
 ---
 
 ## Hypermedia Implementation
