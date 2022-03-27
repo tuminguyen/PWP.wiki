@@ -191,10 +191,9 @@ Write a short rationale of how URL converters are used, including your thoughts 
 | /api/users/ ||||There is no parameter to parse in this resource (UserCollection) so we don't need to use any converter to get all users or create a new one|
 | /api/users/{username}/ |username|String|UserConverter|The "username" parameter in this resource (UserItem) needs to be parsed from string into Python type (return model instance of the specified username)|
 | /api/sports/ ||||There is no parameter to parse in this resource (SportCollection) so we don't need to use any converter to get all users or create a new one|
-| /api/sports/{sport_name}/ |sport_name|String|SportConverter|The "sport_name" parameter in this resource (SportByName) needs to be parsed from string into Python type (return model instance of the specified sport name)|
-| /api/sports/{sport_name}/courts/ |sport_name|String|SportConverter|The "sport_name" parameter in this resource (SportByName) needs to be parsed from string into Python type (return model instance of the specified sport name)|
+| /api/sports/{sport_name}/ |sport_name|String|SportConverter|The "sport_name" parameter in this resource (SportItem) needs to be parsed from string into Python type (return model instance of the specified sport name)|
+| /api/sports/{sport_name}/courts/ |sport_name|String|SportConverter|We need all courts of a specific sport so sport name needs to be parsed|
 | /api/sports/{sport_name}/courts/{court_no}/ |sport_name, court_no|String, Integer|SportConverter, int (built-in converter) |We need the specific court number and sport name to define the court we want to delete|
-| /api/sports/{sport_name}/courts/{court_no}/ ||||
 | /api/reservations/{username}/ |username|String|UserConverter| We need a specific username to find all the reservations corresponding to that account|
 | /api/reservations/{book_id}/ |book_id|Integer|ReservationConverter| We need a specific booking ID to delete the proper one|
 
