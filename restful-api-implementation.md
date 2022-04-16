@@ -63,7 +63,7 @@ A list of all implemented resources. Consider that you do not need to implement 
 |Court collection      | /api/sports/{sport_name}/courts/              | Add a new court and Get details of all courts on a sport for a date          | POST, GET      |     Yes        |
 |Court item | /api/sports/{sport_name}/courts/{court_no}/ | Delete all records of a court (court which is not maintained anymore) and Edit freeslot of a court after user confirmation | DELETE, PUT | Yes |
 |Reservation collection |/api/reservations/{username}/ | Get all reservations or add a new reservation | GET, POST | Yes |
-|Reservation item| /api/reservations/{book_id}/ | Delete a reservation | DELETE | No |
+|Reservation item| /api/reservations/{book_id}/ | Delete a reservation | DELETE | Yes |
 ---
 
 ## Basic implementation
