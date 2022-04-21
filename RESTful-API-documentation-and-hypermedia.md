@@ -99,6 +99,7 @@ For all resources you must cover:
 
 :pencil2: <strong>Put the link to your API documentation here</strong>
 - To check out the YAML file online, go [here](https://book-your-court.herokuapp.com/apidocs/)
+- To check the YAML file from the project, go to **127.0.0.1:5000/apidocs/**
 ![api-docs-screenshot](https://github.com/tuminguyen/PWP/blob/master/uploads/api-documentation-examples.jpg)
 ---
 
