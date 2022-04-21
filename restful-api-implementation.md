@@ -156,6 +156,10 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2: *Write your text here*
 
+- The API is addressable for different endpoints for most data points such as getting the names of the sports, listing available courts and getting the reservations,  etc.,
+- Separate uniform interfaces to get content (GET), create content (POST), edit content(PUT), and delete content(DELETE) are implemented in the APIs
+- The API does not create a session, having not implemented the authentication and caching. Hence, the API does not store any state in the server and is stateless.
+
 ---
 
 ## Extras
