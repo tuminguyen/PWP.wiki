@@ -76,6 +76,10 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 :pencil2: *Write here your text*
 
+![user-diagram](https://github.com/tuminguyen/PWP/blob/master/uploads/user-diagram.png)
+
+
+
 ---
 
 
@@ -116,6 +120,31 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
+
+*Hompage*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/homepage.png)
+
+*Signup*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/signup.png)
+
+*After signup*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/after_signup.png)
+
+*Forgot password*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/forgot_pwd.png)
+
+*Booking dashboard*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/schedule.png.png)
+
+*Booking confirmation*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/confirmation_.png)
+
+*All reservations*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/reservations.png)
+
+*Edit profile*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/profile.png)
+
 
 ## Client implementation
 
