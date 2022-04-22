@@ -101,6 +101,30 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 :pencil2: *Add your diagrams here*
 
+*Hompage*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/wf_homepage.png)
+
+*Signup*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/wf_signup.png)
+
+*After signup*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/wf_after_signup.png)
+
+*Forgot password*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/wf_forgot_pwd.png)
+
+*Booking dashboard*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/wf_schedule.png)
+
+*Booking confirmation*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/wf_confirmation.png)
+
+*All reservations*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/wf_reservations.png)
+
+*Edit profile*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/wf_profile.png)
+
 ---
 
 ### Screen workflow
