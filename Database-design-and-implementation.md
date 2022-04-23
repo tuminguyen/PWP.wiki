@@ -159,8 +159,5 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Database design|Huong Nguyen and Vandana Yadav|8 hours| 
+|Simple database implementation and testing|Huong Nguyen|3 hours| 
