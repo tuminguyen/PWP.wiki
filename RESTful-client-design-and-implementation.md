@@ -255,8 +255,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Documentation|Huong Nguyen|3 hours| 
+|Documentation|Yadav Nguyen|1 hour| 
+|Design and Implementation|Huong Nguyen|4 days| 
