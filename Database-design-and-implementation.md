@@ -160,4 +160,5 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Database design|Huong Nguyen and Vandana Yadav|8 hours| 
+|Database populate|Huong Nguyen and Vandana Yadav|1 hour| 
 |Simple database implementation and testing|Huong Nguyen|3 hours| 
