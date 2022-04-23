@@ -156,7 +156,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+The most **difficult** part of the project was the designing and planning of the database, as we have to redesign the database _(relations among Models, type of fields, etc.,)_ many times to find the best configurations. 
 
+The **easiest** part was the coding part on both front/back-end sides as all of us were fairly experienced in that regard.
 
 ## Comments about the course
 
