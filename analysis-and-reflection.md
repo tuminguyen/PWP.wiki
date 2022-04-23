@@ -73,11 +73,13 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
-
-
-
 :pencil2: *Write here your text*
 
+In the future, we can volume up the scale of this project with new features such as:
+- __Payment:__ integrate the online payment for clients
+- __Booking:__ currently, the slot only can be booked for 1h shift, therefore, to book 2h you have to take 2 bookings. A new feature could be change the duration of the booking (if applicable - free time still available)
+- __Cancelation:__ currently, users/clients can delete their bookings at anytime, however, this should be restricted to a fixed amount of time before the shift start, for example, at least 12 hours.   
+- __Caching and Authentication:__ implement the cache and authentification
 
 
 ## Lessons learnt
@@ -113,11 +115,11 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-
 :pencil2: *Write here your text*
 
-
+What we've learned are:
+- the different ways to route the URL
+- implementations of models, resources
 
 ## Comments about the project
 
@@ -151,8 +153,6 @@ Comment where you encountered the main difficulties while doing your project wor
 </details>
 
 ---
-
-
 
 :pencil2: *Write here your text*
 
@@ -193,6 +193,9 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
+- We should have more meetings with the lecturer regardless the group size
+- Instruction is detailed enough
+- Should have more exercises then the exercise points could be evaluated more in the final grade
 
 
 ## Resources allocation
