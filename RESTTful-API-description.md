@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2:
 
 In this project, we develop a sport booking system called BYC. This work is based on the concept of [play.fi](https://play.fi/booking/booking-front), the sport booking platform over Finland. BYC is re-scaled to one sport center in Oulu only. The web APIs offer users different functionalities, in which, users can see all available courts and time slots to book for their chosen sport and date after logging in. Slots are displayed in grids or table with different colors for **booked** and **free** status. This API can be used for more sport centers over Finland or even the world. We can also utilize it for other booking services such as restaurant or cinema by just slightly modifying the applications.
 
@@ -90,7 +90,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2:
 
 **Main concepts:**
 - User: person who use or experience the BYC system to book courts
@@ -124,7 +124,7 @@ Describe at least two clients or services that could use your Web API. You must 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2:
 
 Describe at least two clients or services that could use your Web API. You must explain here what is the functionality provided by the client/service, and how it uses the Web API to implement this functionality. 
 
@@ -175,7 +175,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2:
 
 **Play.fi:**
 As mentioned earlier, this work resembles play.fi, which utilizes REST APIs with HTTP protocol specifically GET and POST for different functionalities, namely signup, signin and display courts' availability, view the booking history, etc., 
