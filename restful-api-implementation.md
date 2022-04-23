@@ -57,7 +57,7 @@ A list of all implemented resources. Consider that you do not need to implement 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |User collection      | /api/users/             | Get all users or create a new user          | GET, POST     |    Yes         |
-|Users by username      | /api/users/{username}/              | Get, edit or delete a user            | GET, PUT, DELETE       |     Partial        |
+|Users by username      | /api/users/{username}/              | Get, edit or delete a user            | GET, PUT, DELETE       |     Yes        |
 |Sport collection      | /api/sports/              | Get all sports or add a new sport            | GET, POST       |     Yes        |
 |Sport item      | /api/sports/{sport_name}/              | Delete a sport            | DELETE       |     Yes        |
 |Court collection      | /api/sports/{sport_name}/courts/              | Add a new court and Get details of all courts on a sport for a date          | POST, GET      |     Yes        |
@@ -267,9 +267,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-
+|Documentation|Huong Nguyen and Vandana Yadav|2 days| 
+|Basic implementation and testing|Huong Nguyen|1 day| 
+|Basic implementation and testing|Vandana Yadav|4 days|
 
