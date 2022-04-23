@@ -145,29 +145,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
-*Hompage*
-![login](https://github.com/tuminguyen/PWP/blob/master/uploads/homepage.png)
-
-*Signup*
-![login](https://github.com/tuminguyen/PWP/blob/master/uploads/signup.png)
-
-*After signup*
-![login](https://github.com/tuminguyen/PWP/blob/master/uploads/after_signup.png)
-
-*Forgot password*
-![login](https://github.com/tuminguyen/PWP/blob/master/uploads/forgot_pwd.png)
-
-*Booking dashboard*
-![login](https://github.com/tuminguyen/PWP/blob/master/uploads/schedule.png.png)
-
-*Booking confirmation*
-![login](https://github.com/tuminguyen/PWP/blob/master/uploads/confirmation_.png)
-
-*All reservations*
-![login](https://github.com/tuminguyen/PWP/blob/master/uploads/reservations.png)
-
-*Edit profile*
-![login](https://github.com/tuminguyen/PWP/blob/master/uploads/profile.png)
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/screen_flow.png)
 
 
 ## Client implementation
@@ -201,7 +179,31 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+:pencil2: Setup is included in README
+
+*Hompage*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/homepage.png)
+
+*Signup*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/signup.png)
+
+*After signup*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/after_signup.png)
+
+*Forgot password*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/forgot_pwd.png)
+
+*Booking dashboard*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/schedule.png.png)
+
+*Booking confirmation*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/confirmation_.png)
+
+*All reservations*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/reservations.png)
+
+*Edit profile*
+![login](https://github.com/tuminguyen/PWP/blob/master/uploads/profile.png)
 
 ---
 
