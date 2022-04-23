@@ -154,7 +154,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2:
 
 - The API is addressable for different endpoints for most data points such as getting the names of the sports, listing available courts and getting the reservations,  etc.,
 - Separate uniform interfaces to get content (GET), create content (POST), edit content(PUT), and delete content(DELETE) are implemented in the APIs
