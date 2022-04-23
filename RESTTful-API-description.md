@@ -188,8 +188,4 @@ Client can use the API via portal (web interface). They can interact by clicking
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Documentation, database design and create relation diagram|Huong Nguyen and Vandana Yadav|8 hours| 
